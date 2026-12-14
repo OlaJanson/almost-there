@@ -51,8 +51,11 @@ Alla som är inbjudna till repot får förbättra skillsen. Gör så här när a
 **Skillen måste fungera på en ny dator där bara Claude Code finns.** Förutsätt inget som
 råkar finnas hos den som skriver: inte Obsidian, inte särskilda datorer eller servrar,
 inte Tailscale, lokala AI-modeller, egna sökvägar, egna skript eller konton.
-Allt skillen behöver installerar den själv i ett setup-steg (helst utan administratörslösenord),
-eller så fungerar den utan och säger vad som saknas. Spara resultat där användaren väljer.
+Behöver skillen ett verktyg (till exempel Scrapling för att hämta webbsidor) ska det följa med
+i skillpaketet: egna skript i `scripts/`, installation och användning i `references/` eller i
+SKILL.md. Installera Python-beroenden med uv (`uv run --with ...`), inte med systemets Python,
+och helst utan administratörslösenord. Går verktyget inte att installera ska skillen fungera
+utan det och säga vad som saknas. Spara resultat där användaren väljer.
 Granska ändringen mot den här regeln innan du committar.
 
 Varje commit blir en ny version, så de andra får ändringen automatiskt. Ändra aldrig något

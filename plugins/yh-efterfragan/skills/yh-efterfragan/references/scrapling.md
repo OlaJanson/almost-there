@@ -6,23 +6,23 @@ Fungerar bara i Claude Code, eftersom Python körs på användarens dator. I cla
 
 Fråga användaren innan du installerar något.
 
+Kontrollera först om uv finns: `command -v uv || ls ~/.local/bin/uv`. Saknas det:
+`curl -LsSf https://astral.sh/uv/install.sh | sh` (inget administratörslösenord krävs). uv hämtar själv rätt Python.
+
 ```bash
-python3 -m venv ~/scrapling-venv
-~/scrapling-venv/bin/pip install "scrapling[fetchers]"
-~/scrapling-venv/bin/scrapling install
+uv run --python 3.12 --with "scrapling[fetchers]" scrapling install
 ```
 
-Det sista steget laddar ner en webbläsare och tar några minuter.
+Det steget laddar ner en webbläsare och tar några minuter.
 
 ## Använda
 
 ```bash
-~/scrapling-venv/bin/python scripts/scrap.py "https://exempel.se/sida"
-~/scrapling-venv/bin/python scripts/scrap.py --stealth "https://exempel.se/sida"
-~/scrapling-venv/bin/python scripts/scrap.py --css "article" "https://exempel.se/sida"
-```
-
-Sökvägen `scripts/scrap.py` är relativ till skillens mapp. Skriptet provar först en vanlig hämtning. Om sidan är tom eller blockerad öppnar det en dold webbläsare, vilket fungerar för sidor som kräver JavaScript.
+SKILL="<skillens mapp, visas när skillen laddas>"
+uv run --python 3.12 --with "scrapling[fetchers]" python "$SKILL/scripts/scrap.py" "https://exempel.se/sida"
+uv run --python 3.12 --with "scrapling[fetchers]" python "$SKILL/scripts/scrap.py" --stealth "https://exempel.se/sida"
+uv run --python 3.12 --with "scrapling[fetchers]" python "$SKILL/scripts/scrap.py" --css "article" "https://exempel.se/sida"
+``` Skriptet provar först en vanlig hämtning. Om sidan är tom eller blockerad öppnar det en dold webbläsare, vilket fungerar för sidor som kräver JavaScript.
 
 ## Gränser
 
