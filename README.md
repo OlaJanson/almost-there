@@ -11,4 +11,6 @@ Kräver Claude Code: i terminalen eller under fliken Code i Claude-appen. Vanlig
 
 Installation och hur man ändrar en skill: se [INSTALLERA.md](INSTALLERA.md).
 
+Varje skill ska fungera på en ny dator där bara Claude Code finns. Den får inte förutsätta Obsidian, särskilda servrar, Tailscale, lokala modeller eller någon persons egna verktyg.
+
 Lägg aldrig in personuppgifter, intervjuer, inspelningar eller ansökningstext i repot.

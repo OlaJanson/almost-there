@@ -48,6 +48,13 @@ Alla som är inbjudna till repot får förbättra skillsen. Gör så här när a
 3. Commit med ett meddelande som säger vad som ändrats och varför, sedan `git push`.
 4. Kör `/plugin marketplace update almost-there` så att ändringen syns här också.
 
+**Skillen måste fungera på en ny dator där bara Claude Code finns.** Förutsätt inget som
+råkar finnas hos den som skriver: inte Obsidian, inte särskilda datorer eller servrar,
+inte Tailscale, lokala AI-modeller, egna sökvägar, egna skript eller konton.
+Allt skillen behöver installerar den själv i ett setup-steg (helst utan administratörslösenord),
+eller så fungerar den utan och säger vad som saknas. Spara resultat där användaren väljer.
+Granska ändringen mot den här regeln innan du committar.
+
 Varje commit blir en ny version, så de andra får ändringen automatiskt. Ändra aldrig något
 som inte gäller skillen, och lägg aldrig in personuppgifter, inspelningar eller ansökningstext.
 
