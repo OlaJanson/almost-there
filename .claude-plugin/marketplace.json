@@ -1,0 +1,18 @@
+{
+  "name": "almost-there",
+  "owner": {
+    "name": "Ola Janson"
+  },
+  "plugins": [
+    {
+      "name": "yh-efterfragan",
+      "source": "./plugins/yh-efterfragan",
+      "description": "Underlag för efterfrågan i en YH-ansökan: problembild, brett svep efter branschröster, fördjupning och offentliga jobbkontakter."
+    },
+    {
+      "name": "klipp-video",
+      "source": "./plugins/klipp-video",
+      "description": "Tar bort omtag och långa pauser ur en inspelad presentation, helt lokalt på datorn."
+    }
+  ]
+}
